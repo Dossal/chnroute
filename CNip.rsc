@@ -6744,8 +6744,7 @@ add address=218.240.128.0/19 disabled=no list=CNip
 add address=218.240.160.0/21 disabled=no list=CNip
 add address=218.240.168.0/22 disabled=no list=CNip
 add address=218.240.176.0/20 disabled=no list=CNip
-add address=218.241.113.0/24 disabled=no list=CNip
-add address=218.241.114.0/23 disabled=no list=CNip
+add address=218.241.112.0/22 disabled=no list=CNip
 add address=218.241.116.0/23 disabled=no list=CNip
 add address=218.241.118.0/24 disabled=no list=CNip
 add address=218.241.121.0/24 disabled=no list=CNip
@@ -8162,7 +8161,6 @@ add address=49.7.0.0/16 disabled=no list=CNip
 add address=5.10.138.0/23 disabled=no list=CNip
 add address=5.10.140.0/24 disabled=no list=CNip
 add address=5.10.143.0/24 disabled=no list=CNip
-add address=50.114.243.0/24 disabled=no list=CNip
 add address=52.130.0.0/15 disabled=no list=CNip
 add address=52.80.0.0/14 disabled=no list=CNip
 add address=52.80.0.0/15 disabled=no list=CNip
