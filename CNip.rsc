@@ -6533,7 +6533,7 @@ add address=211.102.80.0/20 disabled=no list=CNip
 add address=211.103.0.0/16 disabled=no list=CNip
 add address=211.136.0.0/13 disabled=no list=CNip
 add address=211.144.0.0/12 disabled=no list=CNip
-add address=211.144.10.0/24 disabled=no list=CNip
+add address=211.144.0.0/18 disabled=no list=CNip
 add address=211.144.100.0/22 disabled=no list=CNip
 add address=211.144.104.0/22 disabled=no list=CNip
 add address=211.144.108.0/23 disabled=no list=CNip
@@ -6541,19 +6541,10 @@ add address=211.144.110.0/24 disabled=no list=CNip
 add address=211.144.112.0/24 disabled=no list=CNip
 add address=211.144.114.0/23 disabled=no list=CNip
 add address=211.144.118.0/23 disabled=no list=CNip
-add address=211.144.12.0/22 disabled=no list=CNip
 add address=211.144.120.0/21 disabled=no list=CNip
 add address=211.144.128.0/19 disabled=no list=CNip
-add address=211.144.16.0/22 disabled=no list=CNip
 add address=211.144.192.0/18 disabled=no list=CNip
-add address=211.144.20.0/24 disabled=no list=CNip
-add address=211.144.22.0/24 disabled=no list=CNip
-add address=211.144.24.0/24 disabled=no list=CNip
-add address=211.144.27.0/24 disabled=no list=CNip
-add address=211.144.28.0/23 disabled=no list=CNip
-add address=211.144.32.0/19 disabled=no list=CNip
 add address=211.144.64.0/19 disabled=no list=CNip
-add address=211.144.9.0/24 disabled=no list=CNip
 add address=211.144.96.0/23 disabled=no list=CNip
 add address=211.145.0.0/18 disabled=no list=CNip
 add address=211.145.64.0/20 disabled=no list=CNip
@@ -8258,7 +8249,6 @@ add address=59.111.24.0/22 disabled=no list=CNip
 add address=59.111.242.0/24 disabled=no list=CNip
 add address=59.111.244.0/24 disabled=no list=CNip
 add address=59.111.248.0/21 disabled=no list=CNip
-add address=59.111.32.0/24 disabled=no list=CNip
 add address=59.111.35.0/24 disabled=no list=CNip
 add address=59.111.40.0/21 disabled=no list=CNip
 add address=59.111.64.0/19 disabled=no list=CNip
