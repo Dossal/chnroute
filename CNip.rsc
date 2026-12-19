@@ -171,10 +171,9 @@ add address=101.36.64.0/19 disabled=no list=CNip
 add address=101.36.64.0/20 disabled=no list=CNip
 add address=101.37.0.0/16 disabled=no list=CNip
 add address=101.38.0.0/15 disabled=no list=CNip
-add address=101.39.0.0/16 disabled=no list=CNip
+add address=101.39.224.0/20 disabled=no list=CNip
 add address=101.4.0.0/14 disabled=no list=CNip
 add address=101.40.0.0/14 disabled=no list=CNip
-add address=101.40.0.0/16 disabled=no list=CNip
 add address=101.42.0.0/15 disabled=no list=CNip
 add address=101.48.0.0/15 disabled=no list=CNip
 add address=101.49.148.0/23 disabled=no list=CNip
@@ -6576,7 +6575,6 @@ add address=211.153.0.0/16 disabled=no list=CNip
 add address=211.154.0.0/19 disabled=no list=CNip
 add address=211.154.128.0/17 disabled=no list=CNip
 add address=211.154.64.0/19 disabled=no list=CNip
-add address=211.155.128.0/19 disabled=no list=CNip
 add address=211.155.16.0/20 disabled=no list=CNip
 add address=211.155.160.0/20 disabled=no list=CNip
 add address=211.155.176.0/22 disabled=no list=CNip
