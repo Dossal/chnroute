@@ -7363,6 +7363,7 @@ add address=43.109.224.0/22 disabled=no list=CNip
 add address=43.109.228.0/23 disabled=no list=CNip
 add address=43.109.232.0/21 disabled=no list=CNip
 add address=43.109.24.0/22 disabled=no list=CNip
+add address=43.109.240.0/24 disabled=no list=CNip
 add address=43.109.244.0/22 disabled=no list=CNip
 add address=43.109.28.0/24 disabled=no list=CNip
 add address=43.109.30.0/23 disabled=no list=CNip
